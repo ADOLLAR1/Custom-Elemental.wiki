@@ -1,4 +1,4 @@
-#Installation Guide
+# Installation Guide
 
 1. Make sure you have Node.js server, MySQL server, and a HTTP server.
 2. In the MySQL server create a data base called `ElementsGame` Ex: `CREATE DATABASE ElementsGame;`
