@@ -32,3 +32,4 @@ Colors for elements are defined as a 2 digit decimal integer. The colors are as 
 *   13 - Gray | 7F7F7F
 *   14 - Dark Gray | 3F3F3F
 *   15 - Transparent | 00000000
+*   16 - Rainbow | Special
